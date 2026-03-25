@@ -12,3 +12,5 @@ outputs/results/*.json
 outputs/results/*.csv
 
 !.gitkeep
+!outputs/results/model_metrics.json
+!outputs/results/feature_importance.csv
